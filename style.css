@@ -1,0 +1,89 @@
+@charset "UTF-8";
+/*---------BODY設定----------*/
+body{
+background-color:#82C5D2;
+color:#EFF7F8;
+}
+/*---------見出し設定----------*/
+h1{
+	background-color:#82C5Dd;
+	margin:50px ;
+	text-align:center;
+	border-style:solid;
+	border-color:#EFF7F8;
+	border-width:2px;
+}
+/*---------表設定----------*/
+table{
+background-color:#EFF7F8;
+margin: 3px auto;
+
+}
+th{
+background-color:#5ab6de;
+text-align:center;
+}
+td{
+background-color:#82C5Dd;
+}
+/*---------nav設定----------*/
+ul.nav_menu{
+background-color:#82C5Dd;
+margin:0px 15px;
+padding:10px 25px;
+border-style:solid;
+border-color:#EFF7F8;
+border-width:2px;
+border-radius:60px 60px 60px 60px;
+}
+span{
+font-weight:bold;
+}
+span.white{
+color:#EFF7F8;
+}
+
+li{
+margin:10px 0px;
+}
+div{
+width:640px;
+margin-right:auto;
+margin-left:auto;
+}
+.container{
+text-align:center;
+}
+h1,h2,li,footer{
+text-align:center;
+}
+li{
+list-style:none;
+width:20%;
+float:left;
+}
+ul:after{
+content:"";
+display:block;
+clear:both;
+}
+.loader {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(#0000 calc(1*100%/6),#fff 0 calc(3*100%/6),#0000 0),
+            linear-gradient(#0000 calc(2*100%/6),#fff 0 calc(4*100%/6),#0000 0),
+            linear-gradient(#0000 calc(3*100%/6),#fff 0 calc(5*100%/6),#0000 0);
+  background-size: 10px 400%;
+  background-repeat: no-repeat;
+  animation: matrix 1s infinite linear;
+}
+
+@keyframes matrix {
+  0% {
+    background-position: 0% 100%, 50% 100%, 100% 100%
+  }
+
+  100% {
+    background-position: 0% 0%, 50% 0%, 100% 0%
+  }
+}
